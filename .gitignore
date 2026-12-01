@@ -1,0 +1,10 @@
+# 运行时生成
+settings.json
+error.log
+sounds/
+__pycache__/
+
+# 打包产物（exe 通过 GitHub Release 发布）
+build/
+dist/
+*.spec
