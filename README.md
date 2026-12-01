@@ -6,7 +6,7 @@
 
 ## 下载
 
-到 [Releases](../../releases/latest) 下载 `小麦桌宠.exe`，双击即可运行，不需要安装 Python。支持 Windows 10 / 11。
+到 [Releases](../../releases/latest) 下载 `XiaomaiPet.exe`（页面上显示为「小麦桌宠.exe」），双击即可运行，不需要安装 Python。支持 Windows 10 / 11。
 
 > 第一次打开如果弹出「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」。
 > 程序没有数字签名，又会读取键盘状态来让小麦跟着敲键，所以会被提醒。
